@@ -1,4 +1,4 @@
-# scRNAseq-system-immunology-demo-greypeonues
+# scRNAseq-system-immunology-demo-2026102804
 
 ## Project overview
 
@@ -23,7 +23,7 @@ This demo contains two R scripts:
 ## Directory structure
 
 ```text
-scRNAseq-system-immunology-demo-greypeonues/
+scRNAseq-system-immunology-demo-2026102804/
 │
 ├── README.md
 ├── .gitignore
